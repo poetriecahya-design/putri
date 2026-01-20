@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UD.Cahaya - Jual Beli Hasil Tambak dan Laut</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/latest/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('image/profilepasar\ image.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        .card-product { transition: transform 0.3s; border: none; border-radius: 15px; overflow: hidden; }
+        .card-product:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .btn-whatsapp { background-color: #25d366; color: white; border-radius: 50px; font-weight: bold; }
+        .btn-whatsapp:hover { background-color: #128c7e; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">UD.Cahaya</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Segar Setiap Hari, Harga Pas di Hati</h1>
+            <p class="lead">Jual Hasil Tambak dan Laut, Semua Murah Tergantung Cuaca</p>
+            <a href="#produk" class="btn btn-warning btn-lg fw-bold mt-3">Lihat Produk</a>
+            <a href="https://wa.me/628123456789" class="btn btn-whatsapp btn-lg mt-3"><i class="fab fa-whatsapp"></i> Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <section id="produk" class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Produk Unggulan Kami</h2>
+            <div class="mx-auto bg-warning" style="height: 3px; width: 60px;"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="card card-product shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title fw-bold">Ikan Bandeng</h3>
+                        <p class="text-muted small">Mulai Rp.15.000 / kg</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card card-product shadow-sm">
+                    <img src="image/ikanimage.jpeg" class="card-img-top" alt="Udang">
+                    <div class="card-body text-center">
+                        <h3 class="card-title fw-bold">Udang</h3>
+                        <p class="text-muted small">Mulai Rp.20.000 / kg</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card card-product shadow-sm">
+                    <img src="image/udangimage.jpeg" class="card-img-top" alt="Cabai">
+                    <div class="card-body text-center">
+                        <h3 class="card-title fw-bold">Kerang Dara</h3>
+                        <p class="text-muted small">Mulai Rp.20.000/ kg (Tergantung Cuaca)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card card-product shadow-sm">
+                    <img src="image/kerangdara image.jpeg" class="card-img-top" alt="Sayur Segar">
+                    <div class="card-body text-center">
+                        <h3 class="card-title fw-bold">Kerang Hijau</h3>
+                        <p class="text-muted small">Mulai Rp.5000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center mb-4 mb-md-0">
+                    <img src="image/keranghijau image.jpeg" class="img-fluid rounded-3 shadow" alt="Toko">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Kenapa Harus di UD.Cahaya?</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Barang datang langsung dari nelayan</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Harga dijamin termurah untuk partai besar</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Bisa antar jemput (Delivery) area pasar</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Timbangan jujur dan amanah</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-dark text-white py-5">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-4">Lokasi & Kontak</h3>
+            <p><i class="fas fa-map-marker-alt text-warning me-2"></i> Pasar Sayung Blok C No.2,Demak</p>
+            <p><i class="fas fa-clock text-warning me-2"></i> Buka Setiap Hari: 00.00 - 09.00 WIB</p>
+            <p><i class="fas fa-phone text-warning me-2"></i> 0812-3456-7890</p>
+            <hr class="bg-secondary my-4">
+            <p class="small text-secondary">&copy; 2026 UD.Cahaya Dibuat dengan Bootstrap.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
